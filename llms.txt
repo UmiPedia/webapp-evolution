@@ -1,0 +1,41 @@
+# WebApp Evolution (WebApp 进化论) — UmiPedia
+
+> Interactive bilingual encyclopedia (English & Simplified Chinese) tracing 30 years of web engineering from 1998 HTML tables and FTP uploads to 2026 AI coding agents and global edge delivery.
+
+## Core Hubs
+- English Home: https://webera.umipedia.com/
+- Simplified Chinese Home (简体中文首页): https://webera.umipedia.com/zh-cn/
+- Engineering Role Archives: https://webera.umipedia.com/roles/ | https://webera.umipedia.com/zh-cn/roles/
+- Five Web Eras (1.0 → 5.0): https://webera.umipedia.com/eras/ | https://webera.umipedia.com/zh-cn/eras/
+- Interactive Era War-Room Simulator: https://webera.umipedia.com/war-room/ | https://webera.umipedia.com/zh-cn/war-room/
+- Architecture Comparisons: https://webera.umipedia.com/compare/ | https://webera.umipedia.com/zh-cn/compare/
+
+## Public Engineering Roles (4 Disciplines, 18 Historical Stages)
+- Product Manager (产品经理 (PM)): https://webera.umipedia.com/roles/pm/ | https://webera.umipedia.com/zh-cn/roles/pm/ — From rigid 150-page requirements and waterfall sign-offs to intent-driven AI prototypes and instant telemetry.
+- UI / UX Designer (UI / UX 设计师): https://webera.umipedia.com/roles/ui/ | https://webera.umipedia.com/zh-cn/roles/ui/ — From slicing 9 glossy Photoshop PNGs to responsive Figma design tokens and generative token-locked interfaces.
+- Front-end Engineer (前端工程师 (FE)): https://webera.umipedia.com/roles/fe/ | https://webera.umipedia.com/zh-cn/roles/fe/ — From 1998 HTML tables and IE6 hacks to jQuery Ajax, React declarative UI = f(state), and AI coding agents.
+- Back-end Engineer (后端工程师 (BE)): https://webera.umipedia.com/roles/be/ | https://webera.umipedia.com/zh-cn/roles/be/ — From FTP-uploading PHP to a rack server to microservices, containers, and global edge-cached AI gateways.
+
+## Five Web Eras (1995–2026)
+- Era 1.0 · Stone Age: Tables, FTP & 150-Page Specs (1998 – 2004): https://webera.umipedia.com/eras/1-0-stone-age/ | https://webera.umipedia.com/zh-cn/eras/1-0-stone-age/
+- Era 2.0 · Web 2.0 Apps: Ajax, jQuery & Agile Sprints (2005 – 2012): https://webera.umipedia.com/eras/2-0-web-apps/ | https://webera.umipedia.com/zh-cn/eras/2-0-web-apps/
+- Era 3.0 · Cloud & Mobile: Components, Figma & Containers (2013 – 2021): https://webera.umipedia.com/eras/3-0-cloud-mobile/ | https://webera.umipedia.com/zh-cn/eras/3-0-cloud-mobile/
+- Era 4.0 · AI Copilots, Edge Runtimes & Intent Specs (2022 – 2024): https://webera.umipedia.com/eras/4-0-ai-copilot/ | https://webera.umipedia.com/zh-cn/eras/4-0-ai-copilot/
+- Era 5.0 · Autonomous AI Agents & Edge-Cached Systems (2025 – 2026+): https://webera.umipedia.com/eras/5-0-ai-agents/ | https://webera.umipedia.com/zh-cn/eras/5-0-ai-agents/
+
+## Curated Architecture Comparisons
+- Web 1.0 Stone Age vs. 4.0/5.0 AI Agents Era: https://webera.umipedia.com/compare/web-1-0-vs-ai-era/ | https://webera.umipedia.com/zh-cn/compare/web-1-0-vs-ai-era/
+- 150-Page Waterfall Specs vs. AI-Native Agile Workflow: https://webera.umipedia.com/compare/waterfall-vs-ai-workflow/ | https://webera.umipedia.com/zh-cn/compare/waterfall-vs-ai-workflow/
+- 1998 HTML Table Layouts vs. Modern CSS Grid & Tokens: https://webera.umipedia.com/compare/1998-tables-vs-modern-css/ | https://webera.umipedia.com/zh-cn/compare/1998-tables-vs-modern-css/
+- Empty-Shell CSR SPA vs. Static Prerendered Hybrid Apps: https://webera.umipedia.com/compare/spa-vs-static-prerender/ | https://webera.umipedia.com/zh-cn/compare/spa-vs-static-prerender/
+
+## Interactive Embeds & Deep Links
+- Embeddable 1998 vs 2026 Widget (noindex): https://webera.umipedia.com/embed/era-compare/ | https://webera.umipedia.com/zh-cn/embed/era-compare/
+- Shareable Role/Era Deep Links: https://webera.umipedia.com/roles/fe/?era=1.0&retro=1
+- Shareable War-Room Idea Links: https://webera.umipedia.com/war-room/?idea=Retro+arcade+scoreboard&era=1.0
+
+## UmiPedia Network
+- UmiPedia Portal: https://www.umipedia.com/
+- Dinosaurs World: https://dino.umipedia.com/
+- Coffee Atlas: https://coffee.umipedia.com/
+- Tea Atlas: https://tea.umipedia.com/

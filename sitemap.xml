@@ -1,8 +1,292 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://webera.umipedia.com/</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-08</lastmod>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/roles/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/roles/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/roles/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/roles/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/eras/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/war-room/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/war-room/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/war-room/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/war-room/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/compare/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/roles/pm/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/roles/pm/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/roles/pm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/roles/pm/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/roles/ui/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/roles/ui/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/roles/ui/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/roles/ui/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/roles/fe/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/roles/fe/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/roles/fe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/roles/fe/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/roles/be/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/roles/be/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/roles/be/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/roles/be/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/eras/1-0-stone-age/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/1-0-stone-age/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/1-0-stone-age/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/1-0-stone-age/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/eras/2-0-web-apps/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/2-0-web-apps/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/2-0-web-apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/2-0-web-apps/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/eras/3-0-cloud-mobile/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/3-0-cloud-mobile/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/3-0-cloud-mobile/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/3-0-cloud-mobile/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/eras/4-0-ai-copilot/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/4-0-ai-copilot/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/4-0-ai-copilot/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/4-0-ai-copilot/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/eras/5-0-ai-agents/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/5-0-ai-agents/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/5-0-ai-agents/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/5-0-ai-agents/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/compare/web-1-0-vs-ai-era/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/web-1-0-vs-ai-era/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/web-1-0-vs-ai-era/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/web-1-0-vs-ai-era/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/compare/waterfall-vs-ai-workflow/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/waterfall-vs-ai-workflow/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/waterfall-vs-ai-workflow/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/waterfall-vs-ai-workflow/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/compare/1998-tables-vs-modern-css/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/1998-tables-vs-modern-css/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/1998-tables-vs-modern-css/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/1998-tables-vs-modern-css/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/compare/spa-vs-static-prerender/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/spa-vs-static-prerender/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/spa-vs-static-prerender/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/spa-vs-static-prerender/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/roles/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/roles/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/roles/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/roles/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/eras/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/war-room/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/war-room/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/war-room/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/war-room/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/compare/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/roles/pm/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/roles/pm/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/roles/pm/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/roles/pm/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/roles/ui/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/roles/ui/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/roles/ui/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/roles/ui/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/roles/fe/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/roles/fe/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/roles/fe/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/roles/fe/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/roles/be/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/roles/be/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/roles/be/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/roles/be/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/eras/1-0-stone-age/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/1-0-stone-age/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/1-0-stone-age/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/1-0-stone-age/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/eras/2-0-web-apps/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/2-0-web-apps/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/2-0-web-apps/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/2-0-web-apps/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/eras/3-0-cloud-mobile/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/3-0-cloud-mobile/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/3-0-cloud-mobile/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/3-0-cloud-mobile/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/eras/4-0-ai-copilot/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/4-0-ai-copilot/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/4-0-ai-copilot/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/4-0-ai-copilot/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/eras/5-0-ai-agents/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/5-0-ai-agents/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/5-0-ai-agents/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/5-0-ai-agents/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/compare/web-1-0-vs-ai-era/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/web-1-0-vs-ai-era/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/web-1-0-vs-ai-era/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/web-1-0-vs-ai-era/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/compare/waterfall-vs-ai-workflow/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/waterfall-vs-ai-workflow/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/waterfall-vs-ai-workflow/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/waterfall-vs-ai-workflow/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/compare/1998-tables-vs-modern-css/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/1998-tables-vs-modern-css/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/1998-tables-vs-modern-css/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/1998-tables-vs-modern-css/" />
+  </url>
+  <url>
+    <loc>https://webera.umipedia.com/zh-cn/compare/spa-vs-static-prerender/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/spa-vs-static-prerender/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/spa-vs-static-prerender/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/spa-vs-static-prerender/" />
   </url>
 </urlset>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="color-scheme" content="dark" />
+  <title>移动云原生时代（2013–2021）：组件化与容器 | WebApp 进化论</title>
+  <meta name="description" content="解析智能手机窄屏与高并发洪峰如何催生声明式组件 UI = f(state)、Figma 实时协作设计系统、数据驱动 A/B 实验与 Docker/K8s 云原生微服务。" />
+  <meta name="robots" content="index, follow" />
+  
+  <link rel="canonical" href="https://webera.umipedia.com/zh-cn/eras/3-0-cloud-mobile/" />
+  <link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/3-0-cloud-mobile/" /><link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/3-0-cloud-mobile/" /><link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/3-0-cloud-mobile/" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta property="og:site_name" content="UmiPedia" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:url" content="https://webera.umipedia.com/zh-cn/eras/3-0-cloud-mobile/" />
+  <meta property="og:title" content="移动云原生时代（2013–2021）：组件化与容器 | WebApp 进化论" />
+  <meta property="og:description" content="解析智能手机窄屏与高并发洪峰如何催生声明式组件 UI = f(state)、Figma 实时协作设计系统、数据驱动 A/B 实验与 Docker/K8s 云原生微服务。" />
+  <meta property="og:image" content="https://webera.umipedia.com/og/era-3-0-cloud-mobile.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="3.0 移动云原生时代：组件化、Figma 与容器集群" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="移动云原生时代（2013–2021）：组件化与容器 | WebApp 进化论" />
+  <meta name="twitter:description" content="解析智能手机窄屏与高并发洪峰如何催生声明式组件 UI = f(state)、Figma 实时协作设计系统、数据驱动 A/B 实验与 Docker/K8s 云原生微服务。" />
+  <meta name="twitter:image" content="https://webera.umipedia.com/og/era-3-0-cloud-mobile.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.umipedia.com/#organization","name":"UmiPedia","url":"https://www.umipedia.com/","email":"hello@umipedia.com","logo":{"@type":"ImageObject","url":"https://www.umipedia.com/icon-512.png","width":512,"height":512},"sameAs":["https://github.com/UmiPedia"]}</script><script type="application/ld+json">{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WebApp 进化论","item":"https://webera.umipedia.com/zh-cn/"},{"@type":"ListItem","position":2,"name":"五大演进纪元","item":"https://webera.umipedia.com/zh-cn/eras/"},{"@type":"ListItem","position":3,"name":"3.0 移动云原生时代：组件化、Figma 与容器集群","item":"https://webera.umipedia.com/zh-cn/eras/3-0-cloud-mobile/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":["Article","LearningResource"],"headline":"3.0 移动云原生时代：组件化、Figma 与容器集群","description":"解析智能手机窄屏与高并发洪峰如何催生声明式组件 UI = f(state)、Figma 实时协作设计系统、数据驱动 A/B 实验与 Docker/K8s 云原生微服务。","inLanguage":"zh-CN","datePublished":"2026-11-16","dateModified":"2026-12-08","mainEntityOfPage":"https://webera.umipedia.com/zh-cn/eras/3-0-cloud-mobile/","image":"https://webera.umipedia.com/og/era-3-0-cloud-mobile.jpg","author":{"@id":"https://www.umipedia.com/#organization"},"publisher":{"@id":"https://www.umipedia.com/#organization"},"about":[{"@type":"Thing","sameAs":"https://www.wikidata.org/wiki/Q80993"},{"@type":"Thing","sameAs":"https://www.wikidata.org/wiki/Q19399674"}]}</script>
+  <link rel="stylesheet" href="/css/main.abd8be5b.css" />
+  <script src="https://insights.balmjs.com/script.js" data-website-id="93fd4129-92f0-4457-b071-ac673c63898d" defer="defer"></script>
+</head>
+<body class="bg-[#050508] text-slate-100">
+  <div id="root"><header class="border-b border-slate-800/80 bg-[#050508]/95">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/zh-cn/" class="text-white font-black tracking-tight">WebApp 进化论</a>
+      <nav aria-label="Primary" class="flex flex-wrap items-center gap-4 text-sm text-slate-300">
+        <a href="/zh-cn/" class="hover:text-white">首页</a><a href="/zh-cn/roles/" class="hover:text-white">角色档案</a><a href="/zh-cn/eras/" class="hover:text-white">时代切片</a><a href="/zh-cn/war-room/" class="hover:text-white">时空会议室</a><a href="/zh-cn/compare/" class="hover:text-white">对比</a>
+        <a href="/eras/3-0-cloud-mobile/" class="px-2.5 py-1 rounded border border-slate-700 text-xs font-mono">EN</a>
+      </nav>
+    </div>
+  </header><main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-8">
+      <section class="space-y-3">
+        <p class="text-xs font-mono uppercase tracking-widest text-indigo-300">3.0 · 2013 – 2021</p>
+        <h1 class="text-3xl sm:text-4xl font-black text-white">3.0 移动云原生时代：组件化、Figma 与容器集群</h1>
+        <p class="text-slate-300 max-w-3xl leading-relaxed">当移动端流量反超桌面端，固定像素切图一夜失效。现代研发由此沉淀出声明式组件树、设计令牌系统、自动化 CI/CD 与弹性伸缩容器架构。</p>
+      </section>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <a href="/zh-cn/roles/pm/" class="text-indigo-300 font-bold">产品经理</a>
+                <span class="text-slate-400">3.0 · 数据漏斗与战略对齐</span>
+              </div>
+              <h2 class="text-lg font-extrabold text-white">3.0 信息时代：数据决策与增长漏斗</h2>
+              <p class="text-sm text-slate-300 leading-relaxed">产品经理给每个按钮装上了科学计分板：一半玩家看蓝按钮，一半看绿按钮，用真实数据比出谁更受欢迎！</p>
+              <ul class="list-disc pl-5 text-xs text-slate-400 space-y-1">
+                <li>利用 Amplitude、Mixpanel 等数据分析框架，实时对用户线上行为进行追踪和埋点。</li><li>开展持续的 A/B 测试、灰度发布与增长实验，精细化优化每一个转化漏斗。</li><li>设计与产品在 Figma 云端画布上实时协作，设计稿本身就是可以随时查阅的动态规格。</li><li>通过 OKR 对齐和指标复盘会议，将每个开发任务与核心商业目标绑定。</li>
+              </ul>
+            </article><article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <a href="/zh-cn/roles/ui/" class="text-indigo-300 font-bold">UI 设计师</a>
+                <span class="text-slate-400">3.0 · 云端协作与设计系统</span>
+              </div>
+              <h2 class="text-lg font-extrabold text-white">3.0 信息时代：云端协同与设计令牌</h2>
+              <p class="text-sm text-slate-300 leading-relaxed">设计师把颜色、圆角和字号变成了“魔法颜料桶（Design Tokens）”——改一桶主色，全站几百个页面一秒同步变装！</p>
+              <ul class="list-disc pl-5 text-xs text-slate-400 space-y-1">
+                <li>Figma 席卷全球，多人实时同屏画稿、在线打点批注，打破设计、产品和开发的物理壁垒。</li><li>沉淀高度约束的设计系统（Design System），将色值、圆角等抽象为设计令牌（Design Tokens）直连代码。</li><li>熟练使用 Auto-layout、Variants 和组件嵌套，像写弹性盒模型代码一样搭建自适应界面。</li><li>制作包含丰富微交互动效与阻尼运动曲线的高保真交互原型。</li>
+              </ul>
+            </article><article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <a href="/zh-cn/roles/fe/" class="text-indigo-300 font-bold">前端开发</a>
+                <span class="text-slate-400">3.0 · 双向绑定与工程化萌芽</span>
+              </div>
+              <h2 class="text-lg font-extrabold text-white">3.0 信息时代：双向绑定与工程化萌芽</h2>
+              <p class="text-sm text-slate-300 leading-relaxed">前端代码变成了现代化工厂：有了 npm 零件仓库、Sass 调色机，以及输入框打字就能自动同步到页面的魔法绑定！</p>
+              <ul class="list-disc pl-5 text-xs text-slate-400 space-y-1">
+                <li>引入客户端 MVC/MVVM 软件设计模式，拥抱 AngularJS、Backbone.js 等前端架构框架。</li><li>Sass、Less 等 CSS 预处理器风靡，开始用变量、嵌套与函数组织庞大的样式表。</li><li>Node.js 工具链溢出，Grunt、Gulp 自动化构建与 npm 包管理器重塑前端工作流。</li><li>前后端彻底解耦，前端作为独立静态资源运行，通过 RESTful API 读取 JSON 数据。</li>
+              </ul>
+            </article><article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <a href="/zh-cn/roles/be/" class="text-indigo-300 font-bold">后端开发</a>
+                <span class="text-slate-400">3.0 · 微服务与容器风暴</span>
+              </div>
+              <h2 class="text-lg font-extrabold text-white">3.0 信息时代：微服务与容器风暴</h2>
+              <p class="text-sm text-slate-300 leading-relaxed">后端工程师把每个小服务装进一模一样的 Docker 标准集装箱，再用 Kubernetes 巨型吊车几秒钟复制出 100 台服务器扛住大流量！</p>
+              <ul class="list-disc pl-5 text-xs text-slate-400 space-y-1">
+                <li>单体服务彻底解耦，拆分为由 Docker 容器封装、各司其职的分布式微服务。</li><li>使用 Kubernetes（K8s）在云端计算节点上自动调度上百个容器副本并实现负载均衡。</li><li>引入 Redis 分布式缓存与 Kafka 消息队列，削峰填谷扛住高并发脉冲流量。</li><li>Swagger / OpenAPI 成为通用接口标准，自动生成可交互调试的在线接口文档。</li>
+              </ul>
+            </article>
+      </div>
+      <section class="flex flex-wrap gap-3 text-sm">
+        <a href="/zh-cn/eras/1-0-stone-age/" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-200">1.0 石器时代：表格切图、FTP 覆盖与百页文档</a><a href="/zh-cn/eras/2-0-web-apps/" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-200">2.0 异步应用时代：Ajax、jQuery 与敏捷迭代</a><a href="/zh-cn/eras/4-0-ai-copilot/" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-200">4.0 AI 副驾驶时代：边缘计算、令牌生成与意图规格</a><a href="/zh-cn/eras/5-0-ai-agents/" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-200">5.0 AI 智能体协同时代：自主工程与全球边缘缓存</a>
+      </section>
+    </main><footer class="mt-16 border-t border-slate-800/80 bg-[#050508] text-slate-400 text-xs">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://www.umipedia.com/zh-cn/" class="text-slate-200 font-semibold hover:text-white">UmiPedia 主站</a>
+        <a href="https://www.umipedia.com/zh-cn/worlds/" class="hover:text-white">全部百科站点</a>
+        <a href="https://www.umipedia.com/zh-cn/" class="hover:text-white"></a><a href="https://dino.umipedia.com/zh-cn/" class="hover:text-white"></a><a href="https://coffee.umipedia.com/zh-cn/" class="hover:text-white"></a><a href="https://tea.umipedia.com/" class="hover:text-white"></a>
+      </div>
+      <p class="text-slate-500">UmiPedia · WebApp Evolution (1998–2026)</p>
+    </div>
+  </footer></div>
+  <script type="module" src="/js/main.db6ccb2f.js"></script>
+</body>
+</html>

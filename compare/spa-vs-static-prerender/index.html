@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="color-scheme" content="dark" />
+  <title>CSR SPA vs. Static Prerendering: SEO &amp; CWV | WebApp Evolution</title>
+  <meta name="description" content="Understand why blank &lt;div id=&quot;root&quot;&gt;&lt;/div&gt; SPAs struggle with crawlers, social previews, and LCP—and how build-time static prerendering + split chunks solves both." />
+  <meta name="robots" content="index, follow" />
+  
+  <link rel="canonical" href="https://webera.umipedia.com/compare/spa-vs-static-prerender/" />
+  <link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/spa-vs-static-prerender/" /><link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/spa-vs-static-prerender/" /><link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/spa-vs-static-prerender/" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta property="og:site_name" content="UmiPedia" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://webera.umipedia.com/compare/spa-vs-static-prerender/" />
+  <meta property="og:title" content="CSR SPA vs. Static Prerendering: SEO &amp; CWV | WebApp Evolution" />
+  <meta property="og:description" content="Understand why blank &lt;div id=&quot;root&quot;&gt;&lt;/div&gt; SPAs struggle with crawlers, social previews, and LCP—and how build-time static prerendering + split chunks solves both." />
+  <meta property="og:image" content="https://webera.umipedia.com/og/compare.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Empty-Shell CSR SPA vs. Static Prerendered Hybrid Apps" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="CSR SPA vs. Static Prerendering: SEO &amp; CWV | WebApp Evolution" />
+  <meta name="twitter:description" content="Understand why blank &lt;div id=&quot;root&quot;&gt;&lt;/div&gt; SPAs struggle with crawlers, social previews, and LCP—and how build-time static prerendering + split chunks solves both." />
+  <meta name="twitter:image" content="https://webera.umipedia.com/og/compare.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.umipedia.com/#organization","name":"UmiPedia","url":"https://www.umipedia.com/","email":"hello@umipedia.com","logo":{"@type":"ImageObject","url":"https://www.umipedia.com/icon-512.png","width":512,"height":512},"sameAs":["https://github.com/UmiPedia"]}</script><script type="application/ld+json">{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WebApp Evolution","item":"https://webera.umipedia.com/"},{"@type":"ListItem","position":2,"name":"Architecture Comparisons","item":"https://webera.umipedia.com/compare/"},{"@type":"ListItem","position":3,"name":"Empty-Shell CSR SPA vs. Static Prerendered Hybrid Apps","item":"https://webera.umipedia.com/compare/spa-vs-static-prerender/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":["Article","LearningResource"],"headline":"Empty-Shell CSR SPA vs. Static Prerendered Hybrid Apps","description":"Understand why blank \u003cdiv id=\"root\">\u003c/div> SPAs struggle with crawlers, social previews, and LCP—and how build-time static prerendering + split chunks solves both.","inLanguage":"en","datePublished":"2026-11-16","dateModified":"2026-12-08","mainEntityOfPage":"https://webera.umipedia.com/compare/spa-vs-static-prerender/","image":"https://webera.umipedia.com/og/compare.jpg","author":{"@id":"https://www.umipedia.com/#organization"},"publisher":{"@id":"https://www.umipedia.com/#organization"},"about":[{"@type":"Thing","sameAs":"https://www.wikidata.org/wiki/Q10751267"},{"@type":"Thing","sameAs":"https://www.wikidata.org/wiki/Q466"}]}</script>
+  <link rel="stylesheet" href="/css/main.abd8be5b.css" />
+  <script src="https://insights.balmjs.com/script.js" data-website-id="93fd4129-92f0-4457-b071-ac673c63898d" defer="defer"></script>
+</head>
+<body class="bg-[#050508] text-slate-100">
+  <div id="root"><header class="border-b border-slate-800/80 bg-[#050508]/95">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/" class="text-white font-black tracking-tight">WebApp Evolution</a>
+      <nav aria-label="Primary" class="flex flex-wrap items-center gap-4 text-sm text-slate-300">
+        <a href="/" class="hover:text-white">Home</a><a href="/roles/" class="hover:text-white">Roles</a><a href="/eras/" class="hover:text-white">Eras</a><a href="/war-room/" class="hover:text-white">War-Room</a><a href="/compare/" class="hover:text-white">Compare</a>
+        <a href="/zh-cn/compare/spa-vs-static-prerender/" class="px-2.5 py-1 rounded border border-slate-700 text-xs font-mono">中文</a>
+      </nav>
+    </div>
+  </header><main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-8">
+    <section class="space-y-3">
+      <p class="text-xs font-mono uppercase tracking-widest text-indigo-300">Rendering &amp; SEO Architecture</p>
+      <h1 class="text-3xl sm:text-4xl font-black text-white">Empty-Shell CSR SPA vs. Static Prerendered Hybrid Apps</h1>
+      <p class="text-slate-300 max-w-3xl leading-relaxed">A pure client-rendered SPA ships an empty HTML shell and forces browsers and crawlers to download a massive JS bundle before showing a single word. Build-time static prerendering delivers complete semantic HTML instantly, then hydrates split interactive chunks seamlessly.</p>
+    </section>
+    <section class="rounded-2xl border border-indigo-500/35 bg-indigo-950/25 p-5 space-y-1.5">
+      <h2 class="text-xs font-mono uppercase tracking-wider text-indigo-300">Key Verdict</h2>
+      <p class="text-sm text-indigo-100 leading-relaxed">For interactive encyclopedias, developer tools, and content-rich web apps, static prerendering on a global CDN delivers server-free reliability, instant FCP/LCP, and rich social/search indexing.</p>
+    </section>
+    <section class="webera-compare-table-wrap rounded-2xl border border-slate-800 bg-slate-900/60 overflow-hidden">
+      <table class="webera-compare-table w-full text-left border-collapse">
+        <thead>
+          <tr class="border-b border-slate-800 text-xs font-mono text-slate-400">
+            <th class="px-4 py-3">Dimension</th>
+            <th class="px-4 py-3">Blank-Shell CSR SPA</th>
+            <th class="px-4 py-3 text-indigo-300">Static Prerender + Split Chunks</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-800/80 text-sm">
+          <tr>
+                <td class="px-4 py-3 font-semibold text-white">Initial HTML Payload</td>
+                <td class="px-4 py-3 text-slate-400">Empty &lt;div id=&quot;root&quot;&gt;&lt;/div&gt;</td>
+                <td class="px-4 py-3 text-indigo-100">Complete semantic H1, body &amp; JSON-LD</td>
+              </tr><tr>
+                <td class="px-4 py-3 font-semibold text-white">Social / Link Previews</td>
+                <td class="px-4 py-3 text-slate-400">One generic homepage card for all URLs</td>
+                <td class="px-4 py-3 text-indigo-100">Per-route title, description &amp; 1200×630 JPG</td>
+              </tr><tr>
+                <td class="px-4 py-3 font-semibold text-white">HTTP 404 Handling</td>
+                <td class="px-4 py-3 text-slate-400">Soft 404 (HTTP 200 index fallback)</td>
+                <td class="px-4 py-3 text-indigo-100">True HTTP 404 + X-Robots-Tag: noindex</td>
+              </tr><tr>
+                <td class="px-4 py-3 font-semibold text-white">JS Entry Bundle</td>
+                <td class="px-4 py-3 text-slate-400">Monolithic 600KB–1.2MB single file</td>
+                <td class="px-4 py-3 text-indigo-100">&lt;220KB core + lazy route/data chunks</td>
+              </tr><tr>
+                <td class="px-4 py-3 font-semibold text-white">Hosting Complexity</td>
+                <td class="px-4 py-3 text-slate-400">Static CDN</td>
+                <td class="px-4 py-3 text-indigo-100">100% Static CDN (zero SSR servers)</td>
+              </tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-lg font-extrabold text-white">Engineering Deep Dive</h2>
+      <ul class="space-y-2 text-sm text-slate-300 list-disc pl-5">
+        <li>Crawler &amp; social bot reality: Slack, Discord, X, and many AI bots do not execute client JavaScript—without prerendered per-route meta tags and OG images, every shared link collapses to the same generic card.</li><li>Code splitting discipline: Combining `splitting: true` with route-level `React.lazy` trims monolithic 600KB–1.2MB entry bundles down to ~200KB while keeping every interactive canvas one click away.</li>
+      </ul>
+    </section>
+  </main><footer class="mt-16 border-t border-slate-800/80 bg-[#050508] text-slate-400 text-xs">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://www.umipedia.com/" class="text-slate-200 font-semibold hover:text-white">UmiPedia Home</a>
+        <a href="https://www.umipedia.com/worlds/" class="hover:text-white">All Worlds</a>
+        <a href="https://www.umipedia.com/" class="hover:text-white"></a><a href="https://dino.umipedia.com/" class="hover:text-white"></a><a href="https://coffee.umipedia.com/" class="hover:text-white"></a><a href="https://tea.umipedia.com/en/" class="hover:text-white"></a>
+      </div>
+      <p class="text-slate-500">UmiPedia · WebApp Evolution (1998–2026)</p>
+    </div>
+  </footer></div>
+  <script type="module" src="/js/main.db6ccb2f.js"></script>
+</body>
+</html>

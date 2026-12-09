@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="color-scheme" content="dark" />
+  <title>1998 表格布局 vs 现代 CSS 栅格令牌对比 | WebApp 进化论</title>
+  <meta name="description" content="直观对比 1998 年嵌套 &lt;table&gt; 与 9 块渐变切图在手机上的崩坏现场，以及 Flexbox、CSS Grid 与容器查询如何成就全端响应。" />
+  <meta name="robots" content="index, follow" />
+  
+  <link rel="canonical" href="https://webera.umipedia.com/zh-cn/compare/1998-tables-vs-modern-css/" />
+  <link rel="alternate" hreflang="en" href="https://webera.umipedia.com/compare/1998-tables-vs-modern-css/" /><link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/compare/1998-tables-vs-modern-css/" /><link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/compare/1998-tables-vs-modern-css/" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta property="og:site_name" content="UmiPedia" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:url" content="https://webera.umipedia.com/zh-cn/compare/1998-tables-vs-modern-css/" />
+  <meta property="og:title" content="1998 表格布局 vs 现代 CSS 栅格令牌对比 | WebApp 进化论" />
+  <meta property="og:description" content="直观对比 1998 年嵌套 &lt;table&gt; 与 9 块渐变切图在手机上的崩坏现场，以及 Flexbox、CSS Grid 与容器查询如何成就全端响应。" />
+  <meta property="og:image" content="https://webera.umipedia.com/og/compare.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="1998 表格切图布局 vs 现代 CSS 栅格与组件令牌" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="1998 表格布局 vs 现代 CSS 栅格令牌对比 | WebApp 进化论" />
+  <meta name="twitter:description" content="直观对比 1998 年嵌套 &lt;table&gt; 与 9 块渐变切图在手机上的崩坏现场，以及 Flexbox、CSS Grid 与容器查询如何成就全端响应。" />
+  <meta name="twitter:image" content="https://webera.umipedia.com/og/compare.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.umipedia.com/#organization","name":"UmiPedia","url":"https://www.umipedia.com/","email":"hello@umipedia.com","logo":{"@type":"ImageObject","url":"https://www.umipedia.com/icon-512.png","width":512,"height":512},"sameAs":["https://github.com/UmiPedia"]}</script><script type="application/ld+json">{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WebApp 进化论","item":"https://webera.umipedia.com/zh-cn/"},{"@type":"ListItem","position":2,"name":"架构对比专题","item":"https://webera.umipedia.com/zh-cn/compare/"},{"@type":"ListItem","position":3,"name":"1998 表格切图布局 vs 现代 CSS 栅格与组件令牌","item":"https://webera.umipedia.com/zh-cn/compare/1998-tables-vs-modern-css/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":["Article","LearningResource"],"headline":"1998 表格切图布局 vs 现代 CSS 栅格与组件令牌","description":"直观对比 1998 年嵌套 \u003ctable> 与 9 块渐变切图在手机上的崩坏现场，以及 Flexbox、CSS Grid 与容器查询如何成就全端响应。","inLanguage":"zh-CN","datePublished":"2026-11-16","dateModified":"2026-12-08","mainEntityOfPage":"https://webera.umipedia.com/zh-cn/compare/1998-tables-vs-modern-css/","image":"https://webera.umipedia.com/og/compare.jpg","author":{"@id":"https://www.umipedia.com/#organization"},"publisher":{"@id":"https://www.umipedia.com/#organization"},"about":[{"@type":"Thing","sameAs":"https://www.wikidata.org/wiki/Q46441"},{"@type":"Thing","sameAs":"https://www.wikidata.org/wiki/Q8811"}]}</script>
+  <link rel="stylesheet" href="/css/main.abd8be5b.css" />
+  <script src="https://insights.balmjs.com/script.js" data-website-id="93fd4129-92f0-4457-b071-ac673c63898d" defer="defer"></script>
+</head>
+<body class="bg-[#050508] text-slate-100">
+  <div id="root"><header class="border-b border-slate-800/80 bg-[#050508]/95">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/zh-cn/" class="text-white font-black tracking-tight">WebApp 进化论</a>
+      <nav aria-label="Primary" class="flex flex-wrap items-center gap-4 text-sm text-slate-300">
+        <a href="/zh-cn/" class="hover:text-white">首页</a><a href="/zh-cn/roles/" class="hover:text-white">角色档案</a><a href="/zh-cn/eras/" class="hover:text-white">时代切片</a><a href="/zh-cn/war-room/" class="hover:text-white">时空会议室</a><a href="/zh-cn/compare/" class="hover:text-white">对比</a>
+        <a href="/compare/1998-tables-vs-modern-css/" class="px-2.5 py-1 rounded border border-slate-700 text-xs font-mono">EN</a>
+      </nav>
+    </div>
+  </header><main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-8">
+    <section class="space-y-3">
+      <p class="text-xs font-mono uppercase tracking-widest text-indigo-300">前端布局演进</p>
+      <h1 class="text-3xl sm:text-4xl font-black text-white">1998 表格切图布局 vs 现代 CSS 栅格与组件令牌</h1>
+      <p class="text-slate-300 max-w-3xl leading-relaxed">1998 年做一个圆角按钮要切 9 张小图并用嵌套表格拼合；现代 CSS 原生以 60fps 驱动流式栅格、容器查询卡片与无障碍对比度令牌。</p>
+    </section>
+    <section class="rounded-2xl border border-indigo-500/35 bg-indigo-950/25 p-5 space-y-1.5">
+      <h2 class="text-xs font-mono uppercase tracking-wider text-indigo-300">核心结论</h2>
+      <p class="text-sm text-indigo-100 leading-relaxed">语义化 HTML 与流式 CSS 彻底解耦，用几分之一的代码体量同时赢得移动端适配、一键换肤与无障碍读屏兼容。</p>
+    </section>
+    <section class="webera-compare-table-wrap rounded-2xl border border-slate-800 bg-slate-900/60 overflow-hidden">
+      <table class="webera-compare-table w-full text-left border-collapse">
+        <thead>
+          <tr class="border-b border-slate-800 text-xs font-mono text-slate-400">
+            <th class="px-4 py-3">对比维度</th>
+            <th class="px-4 py-3">1998 嵌套表格 + 切图</th>
+            <th class="px-4 py-3 text-indigo-300">现代 CSS Grid + 设计令牌</th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-slate-800/80 text-sm">
+          <tr>
+                <td class="px-4 py-3 font-semibold text-white">圆角按钮实现成本</td>
+                <td class="px-4 py-3 text-slate-400">9 张切图 + 3×3 嵌套表格</td>
+                <td class="px-4 py-3 text-indigo-100">1 行 border-radius + 颜色令牌</td>
+              </tr><tr>
+                <td class="px-4 py-3 font-semibold text-white">375px 手机表现</td>
+                <td class="px-4 py-3 text-slate-400">严重横向溢出、字小如蚁</td>
+                <td class="px-4 py-3 text-indigo-100">自动流式堆叠、44px 触控热区</td>
+              </tr><tr>
+                <td class="px-4 py-3 font-semibold text-white">无障碍语义</td>
+                <td class="px-4 py-3 text-slate-400">读屏器误报几十个表格单元格</td>
+                <td class="px-4 py-3 text-indigo-100">清晰语义地标与键盘焦点环</td>
+              </tr><tr>
+                <td class="px-4 py-3 font-semibold text-white">主题换肤能力</td>
+                <td class="px-4 py-3 text-slate-400">全套 PS 重新配色切图</td>
+                <td class="px-4 py-3 text-indigo-100">1ms 切换 CSS 变量即刻生效</td>
+              </tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-lg font-extrabold text-white">深度工程拆解</h2>
+      <ul class="space-y-2 text-sm text-slate-300 list-disc pl-5">
+        <li>2007 智能手机为何击碎表格站：写死的 960px 列宽在窄屏上被迫双指缩放；现代媒体查询与 `@container` 让组件在 375px 屏宽自动重排为清晰卡片。</li><li>零切图矢量美学：CSS 变量、原生渐变与 SVG 彻底消灭了“红叉裂图”和高分屏模糊马赛克。</li>
+      </ul>
+    </section>
+  </main><footer class="mt-16 border-t border-slate-800/80 bg-[#050508] text-slate-400 text-xs">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://www.umipedia.com/zh-cn/" class="text-slate-200 font-semibold hover:text-white">UmiPedia 主站</a>
+        <a href="https://www.umipedia.com/zh-cn/worlds/" class="hover:text-white">全部百科站点</a>
+        <a href="https://www.umipedia.com/zh-cn/" class="hover:text-white"></a><a href="https://dino.umipedia.com/zh-cn/" class="hover:text-white"></a><a href="https://coffee.umipedia.com/zh-cn/" class="hover:text-white"></a><a href="https://tea.umipedia.com/" class="hover:text-white"></a>
+      </div>
+      <p class="text-slate-500">UmiPedia · WebApp Evolution (1998–2026)</p>
+    </div>
+  </footer></div>
+  <script type="module" src="/js/main.db6ccb2f.js"></script>
+</body>
+</html>

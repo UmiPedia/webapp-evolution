@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#050508" />
+  <meta name="color-scheme" content="dark" />
+  <title>Web 2.0 时代（2005–2012）：Ajax、jQuery 与敏捷 | WebApp 进化论</title>
+  <meta name="description" content="全景拆解 2005–2012 年 Web 2.0 黄金期：Ajax 无刷新交互、jQuery 抹平浏览器差异、敏捷双周迭代与 RESTful API 的协同崛起。" />
+  <meta name="robots" content="index, follow" />
+  
+  <link rel="canonical" href="https://webera.umipedia.com/zh-cn/eras/2-0-web-apps/" />
+  <link rel="alternate" hreflang="en" href="https://webera.umipedia.com/eras/2-0-web-apps/" /><link rel="alternate" hreflang="zh-CN" href="https://webera.umipedia.com/zh-cn/eras/2-0-web-apps/" /><link rel="alternate" hreflang="x-default" href="https://webera.umipedia.com/eras/2-0-web-apps/" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="shortcut icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta property="og:site_name" content="UmiPedia" />
+  <meta property="og:type" content="article" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:url" content="https://webera.umipedia.com/zh-cn/eras/2-0-web-apps/" />
+  <meta property="og:title" content="Web 2.0 时代（2005–2012）：Ajax、jQuery 与敏捷 | WebApp 进化论" />
+  <meta property="og:description" content="全景拆解 2005–2012 年 Web 2.0 黄金期：Ajax 无刷新交互、jQuery 抹平浏览器差异、敏捷双周迭代与 RESTful API 的协同崛起。" />
+  <meta property="og:image" content="https://webera.umipedia.com/og/era-2-0-web-apps.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="2.0 异步应用时代：Ajax、jQuery 与敏捷迭代" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Web 2.0 时代（2005–2012）：Ajax、jQuery 与敏捷 | WebApp 进化论" />
+  <meta name="twitter:description" content="全景拆解 2005–2012 年 Web 2.0 黄金期：Ajax 无刷新交互、jQuery 抹平浏览器差异、敏捷双周迭代与 RESTful API 的协同崛起。" />
+  <meta name="twitter:image" content="https://webera.umipedia.com/og/era-2-0-web-apps.jpg" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://www.umipedia.com/#organization","name":"UmiPedia","url":"https://www.umipedia.com/","email":"hello@umipedia.com","logo":{"@type":"ImageObject","url":"https://www.umipedia.com/icon-512.png","width":512,"height":512},"sameAs":["https://github.com/UmiPedia"]}</script><script type="application/ld+json">{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"WebApp 进化论","item":"https://webera.umipedia.com/zh-cn/"},{"@type":"ListItem","position":2,"name":"五大演进纪元","item":"https://webera.umipedia.com/zh-cn/eras/"},{"@type":"ListItem","position":3,"name":"2.0 异步应用时代：Ajax、jQuery 与敏捷迭代","item":"https://webera.umipedia.com/zh-cn/eras/2-0-web-apps/"}]}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":["Article","LearningResource"],"headline":"2.0 异步应用时代：Ajax、jQuery 与敏捷迭代","description":"全景拆解 2005–2012 年 Web 2.0 黄金期：Ajax 无刷新交互、jQuery 抹平浏览器差异、敏捷双周迭代与 RESTful API 的协同崛起。","inLanguage":"zh-CN","datePublished":"2026-11-16","dateModified":"2026-12-08","mainEntityOfPage":"https://webera.umipedia.com/zh-cn/eras/2-0-web-apps/","image":"https://webera.umipedia.com/og/era-2-0-web-apps.jpg","author":{"@id":"https://www.umipedia.com/#organization"},"publisher":{"@id":"https://www.umipedia.com/#organization"},"about":[{"@type":"Thing","sameAs":"https://www.wikidata.org/wiki/Q131164"},{"@type":"Thing","sameAs":"https://www.wikidata.org/wiki/Q134471"}]}</script>
+  <link rel="stylesheet" href="/css/main.abd8be5b.css" />
+  <script src="https://insights.balmjs.com/script.js" data-website-id="93fd4129-92f0-4457-b071-ac673c63898d" defer="defer"></script>
+</head>
+<body class="bg-[#050508] text-slate-100">
+  <div id="root"><header class="border-b border-slate-800/80 bg-[#050508]/95">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="/zh-cn/" class="text-white font-black tracking-tight">WebApp 进化论</a>
+      <nav aria-label="Primary" class="flex flex-wrap items-center gap-4 text-sm text-slate-300">
+        <a href="/zh-cn/" class="hover:text-white">首页</a><a href="/zh-cn/roles/" class="hover:text-white">角色档案</a><a href="/zh-cn/eras/" class="hover:text-white">时代切片</a><a href="/zh-cn/war-room/" class="hover:text-white">时空会议室</a><a href="/zh-cn/compare/" class="hover:text-white">对比</a>
+        <a href="/eras/2-0-web-apps/" class="px-2.5 py-1 rounded border border-slate-700 text-xs font-mono">EN</a>
+      </nav>
+    </div>
+  </header><main class="max-w-5xl mx-auto px-4 sm:px-6 py-10 space-y-8">
+      <section class="space-y-3">
+        <p class="text-xs font-mono uppercase tracking-widest text-indigo-300">2.0 · 2005 – 2012</p>
+        <h1 class="text-3xl sm:text-4xl font-black text-white">2.0 异步应用时代：Ajax、jQuery 与敏捷迭代</h1>
+        <p class="text-slate-300 max-w-3xl leading-relaxed">异步请求彻底终结了“点一下按钮整页白屏刷新”的旧体验。研发团队告别半年瀑布流，全面转向双周敏捷冲刺、Git 分支与前后端 JSON 通信。</p>
+      </section>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <a href="/zh-cn/roles/pm/" class="text-indigo-300 font-bold">产品经理</a>
+                <span class="text-slate-400">2.0 · 敏捷革命与迭代故事</span>
+              </div>
+              <h2 class="text-lg font-extrabold text-white">2.0 黄金时代：敏捷革命与迭代故事</h2>
+              <p class="text-sm text-slate-300 leading-relaxed">不再闭门造一整座城堡，而是每两周先拼好一间屋子给玩家试玩，觉得好玩再接着盖下一层！</p>
+              <ul class="list-disc pl-5 text-xs text-slate-400 space-y-1">
+                <li>全面拥抱敏捷开发（Agile/Scrum）框架，制定双周迭代，进行频繁且小步快跑的发布。</li><li>Jira 看板里堆满了故事点、待办事项、看板泳道和看似规律却经常延期的燃尽图表。</li><li>用 Axure RP 制作包含大量条件判断、卡顿跳转的静态高保真线框图。</li><li>撰写格式规范的用户故事（User Story）：‘作为一名用户，我希望...以便于...’</li>
+              </ul>
+            </article><article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <a href="/zh-cn/roles/ui/" class="text-indigo-300 font-bold">UI 设计师</a>
+                <span class="text-slate-400">2.0 · 矢量扁平与流式响应</span>
+              </div>
+              <h2 class="text-lg font-extrabold text-white">2.0 黄金时代：矢量复兴与扁平轻量</h2>
+              <p class="text-sm text-slate-300 leading-relaxed">扔掉沉重的拟物贴皮，改用数学公式画出的矢量图形——从智能手表放大到电视屏幕依然锋利无比！</p>
+              <ul class="list-disc pl-5 text-xs text-slate-400 space-y-1">
+                <li>告别笨重的照片编辑软件，改用 Sketch 等轻量级矢量设计工具进行多尺寸高清排版。</li><li>顺应移动端高分屏爆发，拥抱扁平化（Flat Design）极简视觉，采用自适应栅格和响应式布局。</li><li>网络动态 Web 字体成熟，不再需要把特殊标题字切成透明 PNG 来展示。</li><li>Zeplin、InVision 等数字标注面板诞生，前端可直接在线点选尺寸，UI 告别手工画标注线。</li>
+              </ul>
+            </article><article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <a href="/zh-cn/roles/fe/" class="text-indigo-300 font-bold">前端开发</a>
+                <span class="text-slate-400">2.0 · 异步传输与 DOM 霸权</span>
+              </div>
+              <h2 class="text-lg font-extrabold text-white">2.0 黄金时代：异步传输与 DOM 霸权</h2>
+              <p class="text-sm text-slate-300 leading-relaxed">AJAX 让网页学会了魔法：只在后台悄悄换掉一个数字，整张页面丝滑不闪烁，jQuery 还一举驯服了各路浏览器！</p>
+              <ul class="list-disc pl-5 text-xs text-slate-400 space-y-1">
+                <li>Web 2.0 爆发，通过异步数据获取（AJAX）在不刷新整页的前提下无缝更新局部内容。</li><li>jQuery 横空出世，抹平了各大浏览器之间割裂的 DOM API，让选择器与动画开发无比顺滑。</li><li>网页从静态展示文档演化为交互丰富的网络应用，开始拥抱 HTML5 与 CSS3 新特性。</li><li>数据格式从笨重的 XML 转向轻量的 JSON，并用 CSS 雪碧图拼图减少请求。</li>
+              </ul>
+            </article><article class="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 space-y-2.5">
+              <div class="flex items-center justify-between text-xs font-mono">
+                <a href="/zh-cn/roles/be/" class="text-indigo-300 font-bold">后端开发</a>
+                <span class="text-slate-400">2.0 · 架构规范与关系模型</span>
+              </div>
+              <h2 class="text-lg font-extrabold text-white">2.0 黄金时代：架构规范与关系模型</h2>
+              <p class="text-sm text-slate-300 leading-relaxed">Git 成了代码的时光机再也不怕覆盖丢稿；RESTful JSON 让服务器像自动售货机一样整齐：前端点一下接口就吐出干净数据！</p>
+              <ul class="list-disc pl-5 text-xs text-slate-400 space-y-1">
+                <li>后端走向工业化规范，Ruby on Rails、Django、Spring 等 MVC 框架大放异彩。</li><li>引入 ORM 与可回滚的数据库迁移脚本（Migrations），告别手动改表灾难。</li><li>推广标准 RESTful 规范，用整洁的 JSON 返回结构化数据，实现前后端解耦。</li><li>全面采用 Git 版本控制与自动化部署脚本，彻底埋葬危险的 FTP 手动覆盖。</li>
+              </ul>
+            </article>
+      </div>
+      <section class="flex flex-wrap gap-3 text-sm">
+        <a href="/zh-cn/eras/1-0-stone-age/" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-200">1.0 石器时代：表格切图、FTP 覆盖与百页文档</a><a href="/zh-cn/eras/3-0-cloud-mobile/" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-200">3.0 移动云原生时代：组件化、Figma 与容器集群</a><a href="/zh-cn/eras/4-0-ai-copilot/" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-200">4.0 AI 副驾驶时代：边缘计算、令牌生成与意图规格</a><a href="/zh-cn/eras/5-0-ai-agents/" class="px-3 py-1.5 rounded-lg border border-slate-700 text-slate-200">5.0 AI 智能体协同时代：自主工程与全球边缘缓存</a>
+      </section>
+    </main><footer class="mt-16 border-t border-slate-800/80 bg-[#050508] text-slate-400 text-xs">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div class="flex flex-wrap items-center gap-3">
+        <a href="https://www.umipedia.com/zh-cn/" class="text-slate-200 font-semibold hover:text-white">UmiPedia 主站</a>
+        <a href="https://www.umipedia.com/zh-cn/worlds/" class="hover:text-white">全部百科站点</a>
+        <a href="https://www.umipedia.com/zh-cn/" class="hover:text-white"></a><a href="https://dino.umipedia.com/zh-cn/" class="hover:text-white"></a><a href="https://coffee.umipedia.com/zh-cn/" class="hover:text-white"></a><a href="https://tea.umipedia.com/" class="hover:text-white"></a>
+      </div>
+      <p class="text-slate-500">UmiPedia · WebApp Evolution (1998–2026)</p>
+    </div>
+  </footer></div>
+  <script type="module" src="/js/main.db6ccb2f.js"></script>
+</body>
+</html>
